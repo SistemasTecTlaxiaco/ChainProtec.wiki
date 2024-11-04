@@ -5,5 +5,5 @@
 
 | Realizado por: ChainProtec|
 
-### Hector Eduardo Santiago Bautista 
-### JOSUE ANGEL GARCIA APARICIO
+Hector Eduardo Santiago Bautista 
+JOSUE ANGEL GARCIA APARICIO
