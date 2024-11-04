@@ -1,9 +1,9 @@
-Documento de Requisitos del Sistema
+# Documento de Requisitos del Sistema
 
-Versión: 0.0.1
-Fecha: 25/10/2024
+## Versión: 0.0.1
+## Fecha: 25/10/2024
 
-Realizado por: ChainProtec
+|## Realizado por: ChainProtec|
 
-Hector Eduardo Santiago Bautista 
-JOSUE ANGEL GARCIA APARICIO
+### Hector Eduardo Santiago Bautista 
+### JOSUE ANGEL GARCIA APARICIO
