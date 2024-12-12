@@ -1,5 +1,5 @@
 DIAGRAMA DE CLASES 
-![image](https://github.com/user-attachments/assets/879ce1e5-c412-48bd-9755-48035ddbb191)
+![image](https://github.com/user-attachments/assets/0648e4b0-46f3-4592-b5f0-2292fbbe848d)
 DIAGRAMA SE SECUENCIAS
 Registro de usuario
 ![image](https://github.com/user-attachments/assets/361794f5-1c51-4a7d-a8f8-bc504c5f3dc6)
